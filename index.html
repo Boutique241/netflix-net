@@ -10,8 +10,10 @@ h1{color:#e50914;font-size:42px;margin:0;letter-spacing:2px}
 .price{font-size:32px;font-weight:bold;color:#e50914}
 .btn{display:block;background:#25D366;color:#fff;text-decoration:none;padding:16px;border-radius:30px;font-weight:bold;margin-top:15px}
 .old{text-decoration:line-through;color:#888}
+#heure{background:#e50914;padding:12px;font-weight:bold;text-transform:capitalize}
 </style></head><body>
 <header><h1>NETFLIX.NET</h1><p>Films & Séries en illimité<br>Activation rapide à Libreville</p></header>
+<div id="heure"></div>
 
 <div class="card"><h2>NETFLIX 1 MOIS</h2><div class="price">2 100 F</div><span class="old">3 500 F</span>
 <a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20je%20veux%20Netflix%201%20mois%20%C3%A0%202100F">💬 Commander sur WhatsApp</a></div>
@@ -27,4 +29,14 @@ h1{color:#e50914;font-size:42px;margin:0;letter-spacing:2px}
 
 <p>📲 WhatsApp : 065984601<br>Paiement Moov Money / Airtel Money</p>
 <footer style="color:#777;padding:20px">© NETFLIX.NET - Libreville</footer>
+
+<script>
+function maj(){
+  var d=new Date();
+  document.getElementById('heure').innerHTML =
+  d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})
+    + ' - ' + d.toLocaleTimeString('fr-FR');
+}
+maj(); setInterval(maj,1000);
+</script>
 </body></html>
