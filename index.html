@@ -28,17 +28,17 @@ header{padding:15px}h1{color:#e50914;font-size:42px;margin:10px 0;letter-spacing
 <a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20voici%20mon%20avis%20%3A">💬 Laisser mon avis</a></div>
 <p>📲 WhatsApp : 065984601<br>Paiement Moov Money / Airtel Money</p>
 <footer style="color:#777;padding:20px">© NETFLIX.NET - Libreville</footer>
-
-<iframe name="cache" style="display:none"></iframe>
-<form id="alerte" action="https://formsubmit.co/promaxlivreur0@gmail.com" method="POST" target="cache" style="display:none">
-<input type="hidden" name="_subject" value="Nouveau client sur NETFLIX.NET">
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_url" value="https://boutique241.github.io/netflix-net/">
-<input type="text" name="message" id="msg" value="Un client est entre">
-</form>
 <script>
 function maj(){var d=new Date();document.getElementById('heure').innerHTML=d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+' - '+d.toLocaleTimeString('fr-FR');}
 maj();setInterval(maj,1000);
-document.getElementById('msg').value='Un client vient d entrer sur NETFLIX.NET le '+new Date().toLocaleString('fr-FR');
-setTimeout(function(){document.getElementById('alerte').submit();},1500);
+fetch('https://api.web3forms.com/submit',{
+ method:'POST',
+ headers:{'Content-Type':'application/json','Accept':'application/json'},
+ body:JSON.stringify({
+  access_key:'6b32a574-feba-4b9e-aee6-1671ca68dc68',
+  subject:'Nouveau client sur NETFLIX.NET',
+  from_name:'NETFLIX.NET',
+  message:'Un client vient d entrer sur NETFLIX.NET le '+new Date().toLocaleString('fr-FR')
+ })
+}).catch(function(){});
 </script></body></html>
