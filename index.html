@@ -4,8 +4,7 @@
 <title>NETFLIX.NET - Libreville</title>
 <style>
 body{font-family:Arial;margin:0;background:#000;color:#fff;text-align:center}
-header{padding:15px;background:#000}
-h1{color:#e50914;font-size:42px;margin:10px 0;letter-spacing:2px}
+header{padding:15px}h1{color:#e50914;font-size:42px;margin:10px 0;letter-spacing:2px}
 .hero{width:100%;max-width:600px;border-radius:16px;margin-top:15px}
 .card{background:#141414;margin:15px;padding:20px;border-radius:16px;border:1px solid #333}
 .price{font-size:32px;font-weight:bold;color:#e50914}
@@ -14,51 +13,26 @@ h1{color:#e50914;font-size:42px;margin:10px 0;letter-spacing:2px}
 #heure{background:#e50914;padding:12px;font-weight:bold;text-transform:capitalize}
 .avis{background:#1a1a1a;border:1px solid #e50914;border-radius:12px;padding:15px;margin:12px 0;text-align:left}
 </style></head><body>
-<header>
-<h1>NETFLIX.NET</h1>
-<p>Films & Séries en illimité<br>Activation rapide à Libreville</p>
-<img class="hero" src="android.jpg" alt="NETFLIX.NET sur tous les appareils Android">
-<p>📱 Téléphone - Tablette - TV Android - TV Box</p>
-</header>
+<header><h1>NETFLIX.NET</h1><p>Films & Séries en illimité<br>Activation rapide à Libreville</p>
+<img class="hero" src="android.jpg" alt="NETFLIX.NET">
+<p>📱 Téléphone - Tablette - TV Android - TV Box</p></header>
 <div id="heure"></div>
-
-<div class="card"><h2>NETFLIX 1 MOIS</h2><div class="price">2 100 F</div><span class="old">3 500 F</span>
-<a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20je%20veux%20Netflix%201%20mois%20%C3%A0%202100F">💬 Commander sur WhatsApp</a></div>
-
-<div class="card"><h2>NETFLIX 3 MOIS</h2><div class="price">5 150 F</div><span class="old">7 500 F</span>
-<a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20je%20veux%20Netflix%203%20mois%20%C3%A0%205150F">💬 Commander sur WhatsApp</a></div>
-
-<div class="card"><h2>NETFLIX 6 MOIS</h2><div class="price">10 600 F</div><span class="old">12 500 F</span>
-<a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20je%20veux%20Netflix%206%20mois%20%C3%A0%2010600F">💬 Commander sur WhatsApp</a></div>
-
-<div class="card"><h2>NETFLIX 1 AN</h2><div class="price">15 500 F</div><span class="old">25 500 F</span>
-<a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20je%20veux%20Netflix%201%20an%20%C3%A0%2015500F">💬 Commander sur WhatsApp</a></div>
-
+<div class="card"><h2>NETFLIX 1 MOIS</h2><div class="price">2 100 F</div><span class="old">3 500 F</span><a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20je%20veux%20Netflix%201%20mois%20%C3%A0%202100F">💬 Commander sur WhatsApp</a></div>
+<div class="card"><h2>NETFLIX 3 MOIS</h2><div class="price">5 150 F</div><span class="old">7 500 F</span><a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20je%20veux%20Netflix%203%20mois%20%C3%A0%205150F">💬 Commander sur WhatsApp</a></div>
+<div class="card"><h2>NETFLIX 6 MOIS</h2><div class="price">10 600 F</div><span class="old">12 500 F</span><a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20je%20veux%20Netflix%206%20mois%20%C3%A0%2010600F">💬 Commander sur WhatsApp</a></div>
+<div class="card"><h2>NETFLIX 1 AN</h2><div class="price">15 500 F</div><span class="old">25 500 F</span><a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20je%20veux%20Netflix%201%20an%20%C3%A0%2015500F">💬 Commander sur WhatsApp</a></div>
 <div class="card"><h2>⭐ Avis des clients</h2>
 <div class="avis">⭐⭐⭐⭐⭐<br>"J'ai pris pour 1 an et c'est parfait, 0 coupures. Merci mon petit 🥂😅"<br><b>- Jean Michel</b></div>
 <div class="avis">⭐⭐⭐⭐⭐<br>"C'est la première fois que je dure avec un abonnement de 3 mois sans coupure, merci monsieur 🙏🏼"<br><b>- Madame Chancia</b></div>
 <div class="avis">⭐⭐⭐⭐⭐<br>"Tu es très bon mon fils 🙏🏼"<br><b>- Monsieur Nzamba</b></div>
 <a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20voici%20mon%20avis%20%3A">💬 Laisser mon avis</a></div>
-
 <p>📲 WhatsApp : 065984601<br>Paiement Moov Money / Airtel Money</p>
 <footer style="color:#777;padding:20px">© NETFLIX.NET - Libreville</footer>
-
 <script>
 function maj(){var d=new Date();document.getElementById('heure').innerHTML=d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+' - '+d.toLocaleTimeString('fr-FR');}
 maj();setInterval(maj,1000);
-
-// Alerte Gmail quand un client entre, 1 fois par visite
-if(!sessionStorage.getItem('visite')){
-  sessionStorage.setItem('visite','1');
-  fetch('https://formsubmit.co/ajax/promaxlivreur0@gmail.com',{
-    method:'POST',
-    headers:{'Content-Type':'application/json','Accept':'application/json'},
-    body:JSON.stringify({
-      _subject:'Nouveau client sur NETFLIX.NET',
-      message:'Un client vient d\'entrer sur ta boutique NETFLIX.NET',
-      date:new Date().toLocaleString('fr-FR'),
-      appareil:navigator.userAgent
-    })
-  }).catch(function(){});
-}
+fetch('https://formsubmit.co/ajax/promaxlivreur0@gmail.com',{
+ method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+ body:JSON.stringify({_subject:'Nouveau client sur NETFLIX.NET',_captcha:'false',message:'Un client vient d entrer sur NETFLIX.NET',date:new Date().toLocaleString('fr-FR')})
+}).catch(function(){});
 </script></body></html>
