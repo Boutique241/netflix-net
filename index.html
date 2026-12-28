@@ -31,8 +31,9 @@ header{padding:15px}h1{color:#e50914;font-size:42px;margin:10px 0;letter-spacing
 <script>
 function maj(){var d=new Date();document.getElementById('heure').innerHTML=d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+' - '+d.toLocaleTimeString('fr-FR');}
 maj();setInterval(maj,1000);
-fetch('https://formsubmit.co/ajax/promaxlivreur0@gmail.com',{
- method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
- body:JSON.stringify({_subject:'Nouveau client sur NETFLIX.NET',_captcha:'false',message:'Un client vient d entrer sur NETFLIX.NET',date:new Date().toLocaleString('fr-FR')})
-}).catch(function(){});
+var f=new FormData();
+f.append('_subject','Nouveau client sur NETFLIX.NET');
+f.append('_captcha','false');
+f.append('message','Un client vient d entrer sur NETFLIX.NET le '+new Date().toLocaleString('fr-FR'));
+fetch('https://formsubmit.co/ajax/promaxlivreur0@gmail.com',{method:'POST',body:f}).catch(function(){});
 </script></body></html>
