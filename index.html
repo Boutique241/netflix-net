@@ -1,44 +1,60 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NETFLIX.NET - Libreville</title>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NETFLIX & PRIME VIDEO - Libreville</title>
 <style>
-body{font-family:Arial;margin:0;background:#000;color:#fff;text-align:center}
-header{padding:15px}h1{color:#e50914;font-size:42px;margin:10px 0;letter-spacing:2px}
-.hero{width:100%;max-width:600px;border-radius:16px;margin-top:15px}
-.card{background:#141414;margin:15px;padding:20px;border-radius:16px;border:1px solid #333}
-.price{font-size:32px;font-weight:bold;color:#e50914}
-.btn{display:block;background:#25D366;color:#fff;text-decoration:none;padding:16px;border-radius:30px;font-weight:bold;margin-top:15px}
-.old{text-decoration:line-through;color:#888}
-#heure{background:#e50914;padding:12px;font-weight:bold;text-transform:capitalize}
-.avis{background:#1a1a1a;border:1px solid #e50914;border-radius:12px;padding:15px;margin:12px 0;text-align:left}
-</style></head><body>
-<header><h1>NETFLIX.NET</h1><p>Films & Séries en illimité<br>Activation rapide à Libreville</p>
-<img class="hero" src="android.jpg" alt="NETFLIX.NET">
-<p>📱 Téléphone - Tablette - TV Android - TV Box</p></header>
-<div id="heure"></div>
-<div class="card"><h2>NETFLIX 1 MOIS</h2><div class="price">2 100 F</div><span class="old">3 500 F</span><a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20je%20veux%20Netflix%201%20mois%20%C3%A0%202100F">💬 Commander sur WhatsApp</a></div>
-<div class="card"><h2>NETFLIX 3 MOIS</h2><div class="price">5 150 F</div><span class="old">7 500 F</span><a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20je%20veux%20Netflix%203%20mois%20%C3%A0%205150F">💬 Commander sur WhatsApp</a></div>
-<div class="card"><h2>NETFLIX 6 MOIS</h2><div class="price">10 600 F</div><span class="old">12 500 F</span><a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20je%20veux%20Netflix%206%20mois%20%C3%A0%2010600F">💬 Commander sur WhatsApp</a></div>
-<div class="card"><h2>NETFLIX 1 AN</h2><div class="price">15 500 F</div><span class="old">25 500 F</span><a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20je%20veux%20Netflix%201%20an%20%C3%A0%2015500F">💬 Commander sur WhatsApp</a></div>
-<div class="card"><h2>⭐ Avis des clients</h2>
-<div class="avis">⭐⭐⭐⭐⭐<br>"J'ai pris pour 1 an et c'est parfait, 0 coupures. Merci mon petit 🥂😅"<br><b>- Jean Michel</b></div>
-<div class="avis">⭐⭐⭐⭐⭐<br>"C'est la première fois que je dure avec un abonnement de 3 mois sans coupure, merci monsieur 🙏🏼"<br><b>- Madame Chancia</b></div>
-<div class="avis">⭐⭐⭐⭐⭐<br>"Tu es très bon mon fils 🙏🏼"<br><b>- Monsieur Nzamba</b></div>
-<a class="btn" href="https://wa.me/24165984601?text=Bonjour%20NETFLIX.NET%2C%20voici%20mon%20avis%20%3A">💬 Laisser mon avis</a></div>
-<p>📲 WhatsApp : 065984601<br>Paiement Moov Money / Airtel Money</p>
-<footer style="color:#777;padding:20px">© NETFLIX.NET - Libreville</footer>
-<script>
-function maj(){var d=new Date();document.getElementById('heure').innerHTML=d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+' - '+d.toLocaleTimeString('fr-FR');}
-maj();setInterval(maj,1000);
-fetch('https://api.web3forms.com/submit',{
- method:'POST',
- headers:{'Content-Type':'application/json','Accept':'application/json'},
- body:JSON.stringify({
-  access_key:'6b32a574-feba-4b9e-aee6-1671ca68dc68',
-  subject:'Nouveau client sur NETFLIX.NET',
-  from_name:'NETFLIX.NET',
-  message:'Un client vient d entrer sur NETFLIX.NET le '+new Date().toLocaleString('fr-FR')
- })
-}).catch(function(){});
-</script></body></html>
+body{background:#000;color:#fff;font-family:Arial,sans-serif;margin:0;padding:20px;text-align:center}
+h1{font-size:42px;margin:10px 0}
+.subtitle{color:#ddd;font-size:18px}
+.promo{color:#ffcc00;font-weight:bold;font-size:20px}
+img{width:100%;border-radius:15px;margin:15px 0}
+.card{background:#111;border:1px solid #333;border-radius:15px;padding:25px;margin:20px 0}
+.prix{font-size:38px;font-weight:bold;color:#e50914}
+.ancien{text-decoration:line-through;color:#888;font-size:20px}
+.btn{display:block;background:#25d366;color:#fff;padding:16px;border-radius:12px;text-decoration:none;font-weight:bold;font-size:18px;margin-top:15px}
+.avis{background:#111;border-radius:15px;padding:20px;margin:15px 0;text-align:left}
+.etoiles{color:#ffcc00}
+</style>
+</head>
+<body>
+
+<h1><span style="color:#e50914;">NETFLIX</span> <span style="color:#fff;">&</span> <span style="color:#00a8e1;">PRIME VIDEO</span></h1>
+<p class="subtitle">Films & Séries en illimité<br>Activation rapide à Libreville</p>
+<p class="promo">🔥 PROMO -40% 🔥<br>Paye moins, regarde plus !</p>
+
+<div style="display:flex;gap:10px;justify-content:center;margin:20px 0;">
+<a href="#netflix" style="background:#e50914;color:#fff;padding:14px 20px;border-radius:10px;text-decoration:none;font-weight:bold;">🔴 NETFLIX</a>
+<a href="#prime" style="background:#00a8e1;color:#fff;padding:14px 20px;border-radius:10px;text-decoration:none;font-weight:bold;">🔵 PRIME VIDEO</a>
+</div>
+
+<!-- NETFLIX -->
+<h1 id="netflix" style="color:#e50914;">NETFLIX</h1>
+<img src="netflix.jpg">
+<p>📱 Téléphone - Tablette - TV Android - TV Box<br>📺 Qualité HD</p>
+
+<div class="card"><h2>NETFLIX 1 MOIS</h2><div class="prix">2 100 F</div><div class="ancien">3 500 F</div><a class="btn" href="https://wa.me/24165984601?text=Bonjour,%20je%20veux%20Netflix%201%20mois%20à%202100F">💬 Commander sur WhatsApp</a></div>
+<div class="card"><h2>NETFLIX 3 MOIS</h2><div class="prix">5 150 F</div><div class="ancien">7 500 F</div><a class="btn" href="https://wa.me/24165984601?text=Bonjour,%20je%20veux%20Netflix%203%20mois%20à%205150F">💬 Commander sur WhatsApp</a></div>
+<div class="card"><h2>NETFLIX 6 MOIS</h2><div class="prix">10 600 F</div><div class="ancien">12 500 F</div><a class="btn" href="https://wa.me/24165984601?text=Bonjour,%20je%20veux%20Netflix%206%20mois%20à%2010600F">💬 Commander sur WhatsApp</a></div>
+<div class="card"><h2>NETFLIX 1 AN</h2><div class="prix">15 500 F</div><div class="ancien">25 500 F</div><a class="btn" href="https://wa.me/24165984601?text=Bonjour,%20je%20veux%20Netflix%201%20an%20à%2015500F">💬 Commander sur WhatsApp</a></div>
+
+<!-- PRIME VIDEO -->
+<h1 id="prime" style="color:#00a8e1;margin-top:60px;">PRIME VIDEO</h1>
+<img src="prime.jpg">
+<p>📱 Téléphone - Tablette - TV Android - TV Box<br>📺 Qualité HD</p>
+
+<div class="card"><h2>PRIME VIDEO 1 MOIS</h2><div class="prix" style="color:#00a8e1;">2 100 F</div><div class="ancien">3 500 F</div><a class="btn" href="https://wa.me/24165984601?text=Bonjour,%20je%20veux%20Prime%20Video%201%20mois%20à%202100F">💬 Commander sur WhatsApp</a></div>
+<div class="card"><h2>PRIME VIDEO 3 MOIS</h2><div class="prix" style="color:#00a8e1;">5 150 F</div><div class="ancien">7 500 F</div><a class="btn" href="https://wa.me/24165984601?text=Bonjour,%20je%20veux%20Prime%20Video%203%20mois%20à%205150F">💬 Commander sur WhatsApp</a></div>
+<div class="card"><h2>PRIME VIDEO 6 MOIS</h2><div class="prix" style="color:#00a8e1;">10 600 F</div><div class="ancien">12 500 F</div><a class="btn" href="https://wa.me/24165984601?text=Bonjour,%20je%20veux%20Prime%20Video%206%20mois%20à%2010600F">💬 Commander sur WhatsApp</a></div>
+<div class="card"><h2>PRIME VIDEO 1 AN</h2><div class="prix" style="color:#00a8e1;">15 500 F</div><div class="ancien">25 500 F</div><a class="btn" href="https://wa.me/24165984601?text=Bonjour,%20je%20veux%20Prime%20Video%201%20an%20à%2015500F">💬 Commander sur WhatsApp</a></div>
+
+<h2 style="margin-top:50px;">⭐ Avis des clients</h2>
+<div class="avis"><b>Karim - Libreville</b><div class="etoiles">★★★★★</div>Activation en moins de 10 minutes. Nickel !</div>
+<div class="avis"><b>Sandra - Akanda</b><div class="etoiles">★★★★★</div>Je regarde sur ma TV, aucun bug.</div>
+<div class="avis"><b>Junior - Owendo</b><div class="etoiles">★★★★★</div>Service rapide, je recommande.</div>
+
+<p style="color:#888;margin-top:40px;">📍 Libreville, Gabon<br>💬 WhatsApp : 065 98 46 01</p>
+
+</body>
+</html>
